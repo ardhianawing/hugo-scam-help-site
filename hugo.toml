@@ -1,0 +1,7 @@
+baseURL = "https://example.org/"
+languageCode = "en"
+title = "Scam Help for Nonprofits"
+
+[params]
+  faceseekRef = "YOURCODE"
+  description = "A helper's page for sitting with a victim and checking a photo together."
